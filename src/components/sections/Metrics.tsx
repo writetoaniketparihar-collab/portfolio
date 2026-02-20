@@ -18,9 +18,9 @@ export function Metrics() {
         </FadeIn>
 
         {/* Bento grid layout */}
-        <div className="grid grid-cols-3 gap-px bg-[#E3E8EE]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#E3E8EE]">
           {/* Row 1: Hero metric (45M+) spans 2 cols, then €2.5M */}
-          <FadeIn delay={0} className="col-span-2">
+          <FadeIn delay={0} className="md:col-span-2">
             <div className="bg-white p-8 group hover:bg-[#F6F9FC] transition-colors h-full border-l-[3px] border-l-[#635BFF]">
               <div className="text-5xl md:text-6xl font-extrabold text-[#0A2540] tracking-tight mb-2">
                 <Counter
@@ -80,7 +80,7 @@ export function Metrics() {
           ))}
 
           {/* Row 3: 150+ PMs full width, horizontal layout */}
-          <FadeIn delay={0.4} className="col-span-3">
+          <FadeIn delay={0.4} className="md:col-span-3">
             <div className="bg-white px-8 py-5 group hover:bg-[#F6F9FC] transition-colors flex items-center gap-6">
               <div className="text-4xl md:text-5xl font-extrabold text-[#0A2540] tracking-tight shrink-0">
                 <Counter

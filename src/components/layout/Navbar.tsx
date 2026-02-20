@@ -5,7 +5,7 @@ import { content } from "@/data/content";
 
 const navLinks = [
   { label: "Work", href: "#experience" },
-  { label: "AI Products", href: "#ai-products" },
+  { label: "Builds", href: "#ai-products" },
   { label: "Skills", href: "#skills" },
   { label: "Contact", href: "#contact" },
 ];

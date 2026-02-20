@@ -128,6 +128,18 @@ export const content: SiteContent = {
       },
     },
     {
+      title: "Reducing Image-Related Returns",
+      company: "Zalando SE",
+      description: "Led a cross-team A/B test across three high-value categories to improve product image quality on Zalando's product detail pages, boosting conversion without impacting page load speed.",
+      highlights: ["+18% zoom interactions", "+0.5pp add-to-cart", "1.5% conversion uplift"],
+      detail: {
+        context: "In 2022, recurring signals across user studies, session data, and return reports revealed that 3-5% of all returns cited \"product looked different from images.\" Session replays showed users zooming multiple times on photos and dropping off without adding to cart, especially in footwear and premium apparel. The root cause was not photography — it was image delivery. Zalando's PDPs served standard-resolution JPEGs optimized for 1x displays that appeared soft or grainy on modern retina and 4K screens.",
+        problem: "Simply increasing resolution would have made pages slower, hurting load speed and user experience. We needed to improve perceived image quality and visual trust on PDPs without increasing page load time or data payload — closing the gap between how products looked online and in person.",
+        approach: "Led an A/B test across three high-value categories: footwear, premium apparel, and accessories. Coordinated three teams: PDP team (front-end rendering), global database team (image pipeline), and Zalando Fashion Studio (source assets).\n\nUsed WebP, a modern compression format delivering high-resolution images at significantly smaller file sizes than JPEG.\n\n\u2022 Control: standard-resolution JPEG images (existing experience)\n\u2022 Test: 2x-density WebP images served via image CDN with lazy loading and responsive resizing\n\u2022 Ran across desktop and mobile web for two weeks",
+        impact: "\u2022 Zoom interactions: +18%\n\u2022 Add-to-cart rate: +0.5 percentage points\n\u2022 Conversion rate: 4.00% → 4.06% (1.5% relative uplift)\n\u2022 LCP (load speed): unchanged at 2.7 seconds\n\u2022 \"Product looked different\" returns: ~10-15% directional reduction",
+      },
+    },
+    {
       title: "Placker Onboarding",
       company: "Placker",
       description: "Redesigned the activation funnel for a B2B project management platform with 1,000+ paying customers, turning solo users into collaborators.",

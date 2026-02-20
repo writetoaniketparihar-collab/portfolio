@@ -7,14 +7,13 @@ export function AIProducts() {
       <div className="max-w-6xl mx-auto px-6">
         <FadeIn className="mb-14">
           <p className="text-xs text-[#635BFF] uppercase tracking-widest font-semibold mb-2">
-            AI Products Built
+            Side Projects
           </p>
           <h2 className="text-2xl md:text-3xl font-bold text-[#0A2540]">
-            I don&apos;t just manage. I build.
+            Things I&apos;ve shipped.
           </h2>
           <p className="text-sm text-[#425466] mt-3 max-w-xl leading-relaxed">
-            Hands-on AI products shipped end-to-end using Claude Code, N8N, and
-            Lovable — all with real users.
+            Products built end-to-end using AI tools - all with real users.
           </p>
         </FadeIn>
 

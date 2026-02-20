@@ -127,9 +127,9 @@ export function Portfolio() {
             </h2>
           </FadeIn>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {content.portfolio.map((item, i) => (
-              <FadeIn key={item.company} delay={i * 0.1}>
+              <FadeIn key={item.title} delay={i * 0.1}>
                 <button
                   onClick={() => setActiveItem(item)}
                   className="group block w-full text-left bg-[#F6F9FC] rounded-2xl border border-[#E3E8EE] p-6 hover:border-[#635BFF]/30 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 h-full"
