@@ -89,8 +89,6 @@ export function Contact() {
           <span>Remote-friendly</span>
           <span>·</span>
           <span>Immediate availability</span>
-          <span>·</span>
-          <span>€65–80/hr</span>
         </motion.div>
       </div>
     </section>
