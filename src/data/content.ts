@@ -182,7 +182,7 @@ export const content: SiteContent = {
       name: "Claude Spend",
       description:
         "An analytics tool that gives Claude Code users full visibility into their token usage, costs, and session activity through a clean web dashboard.",
-      stat: "100+",
+      stat: "200+",
       statLabel: "users",
       tech: ["Node.js", "Claude Code"],
       link: "https://claudespend.live",
