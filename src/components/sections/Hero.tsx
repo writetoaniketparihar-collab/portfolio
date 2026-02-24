@@ -136,7 +136,10 @@ export function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 flex flex-col justify-center flex-1 max-w-6xl mx-auto px-6 pt-24 pb-16 w-full">
+      <div
+        className="relative z-10 flex flex-col justify-center flex-1 max-w-6xl mx-auto px-6 pb-16 w-full"
+        style={{ paddingTop: "calc(96px + var(--banner-height, 0px))" }}
+      >
         <div className="grid lg:grid-cols-[1fr_380px] gap-12 items-center">
 
           {/* Left: text */}

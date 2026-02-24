@@ -185,7 +185,7 @@ export const content: SiteContent = {
       stat: "100+",
       statLabel: "users",
       tech: ["Node.js", "Claude Code"],
-      link: "https://github.com/writetoaniketparihar-collab/claude-spend",
+      link: "https://claudespend.live",
     },
     {
       name: "Finance for Product Managers",

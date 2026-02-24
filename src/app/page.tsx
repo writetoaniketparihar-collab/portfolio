@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { TopBanner } from "@/components/layout/TopBanner";
 import { Hero } from "@/components/sections/Hero";
 import { Metrics } from "@/components/sections/Metrics";
 import { Experience } from "@/components/sections/Experience";
@@ -16,6 +17,7 @@ export default function Home() {
     <>
       <ScrollProgress />
       <SectionNav />
+      <TopBanner />
       <Navbar />
       <main>
         <Hero />

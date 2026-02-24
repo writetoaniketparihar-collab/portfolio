@@ -12,8 +12,9 @@ export function ScrollProgress() {
 
   return (
     <motion.div
-      className="fixed top-0 left-0 right-0 h-[2px] z-[60] origin-left"
+      className="fixed left-0 right-0 h-[2px] z-[60] origin-left"
       style={{
+        top: "var(--banner-height, 0px)",
         scaleX,
         background: "linear-gradient(90deg, #635BFF 0%, #818CF8 50%, #635BFF 100%)",
       }}
