@@ -22,7 +22,7 @@ export function TopBanner() {
       style={{ height: BANNER_HEIGHT }}
     >
       <a
-        href="https://www.linkedin.com/posts/writetoaniketparihar_i-keep-hitting-the-claude-code-usage-limit-activity"
+        href="https://www.linkedin.com/posts/writetoaniketparihar_i-keep-hitting-the-claude-code-usage-limit-activity-7431248823735279617-rRZO"
         target="_blank"
         rel="noopener noreferrer"
         className="hover:underline font-medium"
